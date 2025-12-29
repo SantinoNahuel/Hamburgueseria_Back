@@ -1,0 +1,11 @@
+Aca vive la logica del negocio
+
+Por ejempplo CartService sabe como agregar productos a un carrito, calcular precios, etc.
+
+
+Conecta controllers con repositorios
+
+@Service: Clase de negocio, no expone endpoints
+
+@Transactional: Garantiza consistencia, uso el readOnly = true
+

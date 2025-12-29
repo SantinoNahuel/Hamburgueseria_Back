@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/hamburgueseria
+      ?createDatabaseIfNotExist=true
+      &useSSL=false
+      &allowPublicKeyRetrieval=true
+      &serverTimezone=America/Argentina/Buenos_Aires
+    username: root # o root
+    password: Santino#10 # si root no tiene pass, dejá password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true

@@ -1,0 +1,5 @@
+Aca van los JPA clases
+
+Representa una tabla de la base de datos
+
+Se usa para mapear objetos Java en tablas SQL

@@ -1,0 +1,3 @@
+Lugar para excepciones personalizadas
+
+Sirve para manejar errores de forma clara 

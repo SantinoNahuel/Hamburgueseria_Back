@@ -1,0 +1,14 @@
+Los controleers son las clases que definen los endpoint de mi api
+
+Funcion: reciben las peticiones del HTTP del front y me dan la logica al service
+
+Get: Obtener datos
+
+POST: Se usa para crear algo nuevo o hacer una accion
+
+Patch: Se usa para modificar un recurso existente, solo cambia algunos campos
+
+Delete: Eliminar recursos
+
+DTO: Es una clase para transportar datos entre capas de aplicacion, backend a frontend. Se usa por seguridad, eficiencia y flexibilidad.
+

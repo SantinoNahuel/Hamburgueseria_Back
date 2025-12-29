@@ -1,0 +1,6 @@
+Aca van las interfaces que extienden de JpaRepository
+
+Spring genera automaticamente la implementacion para consultar/guardar entidades en la BEBIDA
+
+Maneja la capa de persistencia
+
